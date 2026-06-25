@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Healthy Life Medical Centre  </title>
+    </head>
+    <style>        
+    body { 
+        font-family: 'Courier New', Courier, monospace;
+        background-color: darkgray;
+        border: 3px solid navy;
+        font-size: 22px
+    }
+   
+ .container {
+            width: 80%;
+            padding: 20px;
+            margin: 20px
+   
+    }
+   label {  
+      font-weight: bold;
+   margin: 8px;
+
+
+   }
+    input {
+      width:100%;
+      border:1px solid black;
+      height:30px;
+    }
+   h{
+      color:darkgreen;
+      text-align:center;
+      font-size: 34px;
+      font-weight: bold;
+    }
+   .text-box{
+      width:100%;
+      padding:20px;
+
+    }
+    .radio-group,
+    .checkbox-group{
+      margin-bottom: 15px;
+    }
+.checkbox-group input,
+.radio-group input{
+  width: auto;
+  margin-right: 5px;
+}
+
+
+
+.button{
+  padding: 10px;
+  margin: 5px;
+  border:none;
+  border: radius 5px;
+  cursor: pointer;
+}
+.submit-button { 
+  background-color:green;
+  color:white;
+  width: 100px;
+  height: 60px
+}
+  .reset-button { 
+  background-color:green;
+  color:white;
+  width: 100px;
+  height: 60px;
+
+}
+  
+    </style>
+    <body>
+      <img src="logo.png" alt="logo", width="200px"height="auto">
+        <div class="container">
+            <h>"Healthy Life Medical Centre - Patient Registration Form</h>
+            <form action="#" method="post">
+                <label for="fullname"> patients full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <label for="emailaddress"> email address:</label>
+                <input type="email" id="email address" name="email address" required>
+                <label for="password">password</label>
+                <input type="password" id="password" name="password" required>
+                <label for="dateofbirth"> date of birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br>
+                <br>
+                <label for="gender">gender</label>
+                
+              
+                <input type="radio"id="male" name="gender" value="male">
+                <label for="male">male:</label>
+                <input type="radio" id="famele" name="gender" value="male">      
+                <label for="female">female:</label>
+                <input type="radio" id="others" name= "gender" value="other">
+                <label for="other">others</label>
+            </div>
+                <label for="Medical Conditions">Medical Conditions</label>
+<div class="checkbok-group">
+  <input type="checkbox" id="diabetes" name="condition" value="diabetes">
+  <label for="diabetes">diabetes</label> <br>
+  <input type="checkbox" id="hypertension" name=" condition" value="Hypertension">
+  <label for="Hypertension">Hypertension </label> <br>
+  <input type="checkbox" id="Asthma" name="condition" value="Asthma">
+  <label for="Asthma">Asthma</label>
+  <input type="checkbox" id="None" name="condition" value="None">
+  <label for="none">none</label>
+  <br>
+  <br>
+</div>
+<label for="department">departments</label>
+<select id="department" name="department">
+  <option value="">---generally departments</option>
+  <option value="General Medicine">General Medicine </option>
+  <option value="Pediatrics">Pediatrics</option>
+  <option value="Dentistry">Dentistry </option>
+  <option value="Laboratory">Laboratory</option>
+</select>
+<br>
+<br>
+<label for="comments">comments</label>
+<textarea id="comments" name="comments" rows="6"></textarea>
+<br>
+<br>
+<div class="buttons">
+<button type="submit" class="submit-button">submit</button>
+
+<button type="reset" class="reset-button">reset</button>
+</div>
+</form>
+ </body>
+</html>
